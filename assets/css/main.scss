@@ -87,6 +87,15 @@
 
 }
 
+.preprint-box-text {
+    width: 100%;
+
+    .preprint-meta {
+        color: $gray;
+        font-size: .9em;
+    }
+}
+
 $scroll_offset : 2em;
 h1:before, .anchor:before { 
     content: ''; 

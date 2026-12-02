@@ -44,7 +44,7 @@ My research interests lie in the area of natural language processing, especially
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/moe.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-Understanding the Mixture-of-Experts with Nadaraya-Watson Kernel
+[Understanding the Mixture-of-Experts with Nadaraya-Watson Kernel](https://arxiv.org/abs/2509.25913)
 
 Chuanyang Zheng, Jiankai Sun, Yihang Gao, Enze Xie, Yuehao Wang, Peihao Wang, **Ting Xu**, Matthew Chang, Liliang Ren, Jingyao Li, Jing Xiong, Kashif Rasul, Mac Schwager, Anderson Schneider, Zhangyang Wang, Yuriy Nevmyvaka 
 </div>
@@ -83,6 +83,17 @@ Chuanyang Zheng, Jiankai Sun, Yihang Gao, Enze Xie, Yuehao Wang, Peihao Wang, **
 [**Dataset**](https://github.com/NJUNLP/DMASTE) 
 - This paper introduces a new dataset, named DMASTE, which is manually annotated to better fit real-world scenarios by providing more diverse and realistic reviews for the ASTE task. 
 </div>
+</div>
+
+<span class='anchor' id="-preprints"></span>
+# 📄 Preprints
+
+<div class='preprint-box-text' markdown="1">
+
+[**Last Translation Benchmark**](https://arxiv.org/abs/2609.04173) · <span class="preprint-meta">arXiv, 2026</span>
+
+[**Benchmarking the Thinking Mode of Multimodal Large Language Models in Clinical Tasks**](https://arxiv.org/abs/2511.03328) · <span class="preprint-meta">arXiv, 2025</span>
+
 </div>
 
 <span class='anchor' id="-honors-and-awards"></span>
